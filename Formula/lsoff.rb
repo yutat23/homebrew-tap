@@ -1,28 +1,28 @@
 class Lsoff < Formula
   desc "CLI/TUI for listing listening TCP/UDP ports"
   homepage "https://github.com/yutat23/lsoff"
-  version "0.1.6"
+  version "0.1.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-darwin-arm64"
-      sha256 "509d9dac4ccc67ad287dcfd719e52b2fa4a893217097628777974c139d23e7e1"
+      url "https://github.com/yutat23/lsoff/releases/download/v0.1.7/lsoff-darwin-arm64"
+      sha256 "fc86be918c11d9849ae93ebb7eb8c0e4428c87fc013363d2ebbf0c21525dbf95"
     end
     on_intel do
-      url "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-darwin-amd64"
-      sha256 "53ac922e985dfcace432ad79f0e75452b384e18da414a8d2bc2ce19efd76c977"
+      url "https://github.com/yutat23/lsoff/releases/download/v0.1.7/lsoff-darwin-amd64"
+      sha256 "56abc3e2596c3cd54ec326c78d7c74cb21ce7e1a3f3c7d610ebed43664f6764e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-linux-arm64"
-      sha256 "a1d50684fe50fc17418b3cbf12bf514042142796b9dad386d317982752a0e360"
+      url "https://github.com/yutat23/lsoff/releases/download/v0.1.7/lsoff-linux-arm64"
+      sha256 "aed497ec7648fd1a672cc52796962eda0e7b99a4ebaad6d57ee1d8226849efb2"
     end
     on_intel do
-      url "https://github.com/yutat23/lsoff/releases/download/v0.1.6/lsoff-linux-amd64"
-      sha256 "e720e2e12ebe76df450810321ba2e2f2c509d1acdeef37658d4cbbb2b384e733"
+      url "https://github.com/yutat23/lsoff/releases/download/v0.1.7/lsoff-linux-amd64"
+      sha256 "99dba2c2453fc54e5c7fba33dcfa0846e0925a75167b0012ae76aa7ce98b5c3f"
     end
   end
 
